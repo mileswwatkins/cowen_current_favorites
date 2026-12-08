@@ -103,8 +103,8 @@
         "url": "https://tylercowensethnicdiningguide.com/index.php/marib/",
         "address": "6981 Hechinger Drive, Springfield, VA",
         "coordinates": [
-            -77.1848547,
-            38.7953435
+            -77.18545069999999,
+            38.79562170000001
         ]
     },
     {
@@ -177,6 +177,24 @@
         "coordinates": [
             -77.2711257,
             38.8440804
+        ]
+    },
+    {
+        "name": "Shakthi",
+        "url": "https://tylercowensethnicdiningguide.com/index.php/shakthi/",
+        "address": "3807 Mount Vernon Avenue, Alexandria, VA",
+        "coordinates": [
+            -77.0623153,
+            38.8395962
+        ]
+    },
+    {
+        "name": "Siroo",
+        "url": "https://tylercowensethnicdiningguide.com/index.php/siroo/",
+        "address": "4231-N Markham Street, Annandale, VA",
+        "coordinates": [
+            -77.1978489,
+            38.8325586
         ]
     },
     {
